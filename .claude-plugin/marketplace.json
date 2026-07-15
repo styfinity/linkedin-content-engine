@@ -1,0 +1,22 @@
+{
+  "name": "styfinity",
+  "owner": {
+    "name": "Josh Stylianou",
+    "email": "joshua@styfinity.com",
+    "url": "https://styfinity.com"
+  },
+  "metadata": {
+    "description": "Styfinity's free Claude Code tooling for revenue operators and creators.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "linkedin-content-engine",
+      "source": "./",
+      "description": "10 LinkedIn content skills + a conductor + a SessionStart brief-loader. Write 5 posts a week in your voice, score every hook, strip the AI tells. Draft-first, nothing posts on its own.",
+      "version": "1.0.0",
+      "author": { "name": "Josh Stylianou", "url": "https://styfinity.com" },
+      "keywords": ["linkedin", "content", "personal-brand", "creator", "distribution", "copywriting"]
+    }
+  ]
+}

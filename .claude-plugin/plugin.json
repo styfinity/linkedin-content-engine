@@ -1,0 +1,17 @@
+{
+  "name": "linkedin-content-engine",
+  "displayName": "Styfinity LinkedIn Content Engine",
+  "version": "1.0.0",
+  "description": "Write 5 LinkedIn posts a week in your voice, entirely inside Claude Code. 10 content skills that draft viral-ready posts on 10 proven hook formulas, score every hook before it goes out, and strip every tell that makes a post read like a bot wrote it. Built so a sub-5k account wins distribution on the hook and the frequency, not the follower count. A SessionStart hook loads your brief into every session, so every skill writes in your voice, for your ICP, with your offer. Draft-first by design: Claude drafts, you approve, nothing posts on its own.",
+  "author": {
+    "name": "Josh Stylianou",
+    "email": "joshua@styfinity.com",
+    "url": "https://styfinity.com"
+  },
+  "homepage": "https://styfinity.com",
+  "repository": "https://github.com/styfinity/linkedin-content-engine",
+  "license": "MIT",
+  "keywords": ["linkedin", "content", "personal-brand", "creator", "distribution", "copywriting", "ghostwriting", "b2b", "social-selling", "claude-code"],
+  "skills": "./skills/",
+  "hooks": "./hooks/hooks.json"
+}
